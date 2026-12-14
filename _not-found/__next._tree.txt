@@ -1,4 +1,4 @@
-:HL["/igloo-coworking/_next/static/chunks/390ppld3aulu-.css","style"]
+:HL["/igloo-coworking/_next/static/chunks/3apoiiysjxl76.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"SAzCrWgSKS2stKVPXf-6m","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xijxIQmjwz9FkE7VuoKhQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

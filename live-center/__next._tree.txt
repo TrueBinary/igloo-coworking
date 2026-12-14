@@ -1,8 +1,8 @@
-:HL["/igloo-coworking/_next/static/chunks/390ppld3aulu-.css","style"]
+:HL["/igloo-coworking/_next/static/chunks/3apoiiysjxl76.css","style"]
 :HL["/igloo-coworking/_next/static/media/1cb49a9fe872cb43-s.p.2mm3nq9i83l-m.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/igloo-coworking/_next/static/media/76e9fd951b869c7b-s.p.3bh2vc0w-r-ll.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/igloo-coworking/_next/static/media/7d5fb2925213f00b-s.p.1rxow-1e39pm_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["assets/logo-igloo.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"live-center","h":96,"c":"$Q2"}]]
-0:{"b":"SAzCrWgSKS2stKVPXf-6m","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xijxIQmjwz9FkE7VuoKhQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
